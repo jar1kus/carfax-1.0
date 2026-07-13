@@ -1,0 +1,15 @@
+node_modules/
+.next/
+out/
+dist/
+coverage/
+.vercel/
+*.log
+.env*
+!.env.example
+.prisma/
+
+# Legacy static site files replaced by the Next.js application
+/index.html
+/script.js
+/style.css

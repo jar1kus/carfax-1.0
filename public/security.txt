@@ -1,0 +1,2 @@
+Turnstile / reCAPTCHA integration placeholder.
+Add site key and frontend widget here if needed.
